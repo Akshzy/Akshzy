@@ -57,6 +57,7 @@ When I'm not coding, you'll probably find me:
 | Project | What it does | Stack |
 | --- | --- | --- |
 | **[Audiophile](https://github.com/Akshzy/audiophile)** · [Live app](https://audiophile-lime-five.vercel.app/) | Audio toolkit for batch MP3 exports and level-matched EQ previews | Python · JavaScript · Web Audio · Vercel |
+| **Open Karaoke** | Karaoke project | — |
 | **[MedBot](https://github.com/Akshzy/medbot)** | AI-powered medical chatbot using NLP and transformer-based models | Python · Rasa · Transformers |
 | **[SafeRoute](https://github.com/Akshzy/saferoute)** | Crime-aware routing system exploring graph-based intelligence | C++ · GNN |
 | **[Hospital Management](https://github.com/Akshzy/hospital_v2)** | Full-stack system for managing patients, records and appointments | JavaScript |
